@@ -8,7 +8,7 @@
 # solo lectura donde la imagen lo permite (5.12). Las imágenes van fijadas por digest (H-64).
 services:
   db:
-    image: postgres:16@sha256:ca0bd484cb98bf4b24eb1010e73fb3fcbd6714d240fbc1a10eea5b7dbecb641d
+    image: postgres:19@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
     environment:
       POSTGRES_DB: portero
       POSTGRES_USER: portero
@@ -36,7 +36,7 @@ services:
 
   # Base para pruebas de integración: datos en RAM, se pierden al apagar. Credenciales desechables.
   db-test:
-    image: postgres:16@sha256:ca0bd484cb98bf4b24eb1010e73fb3fcbd6714d240fbc1a10eea5b7dbecb641d
+    image: postgres:19@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e
     environment:
       POSTGRES_DB: portero_test
       POSTGRES_USER: portero
